@@ -22,7 +22,8 @@ la versione che hai e l'ultima uscita, e i pulsanti **Installa**, **Aggiorna** e
 3. **Avanti → Installa**: non servono permessi da amministratore. Il launcher si apre da solo e lo ritrovi
    nel menu Start come *Eraser Launcher*.
 
-Su Windows, per ora, ci sono **Soul Spark** e **Tidy My Cloud**; le altre app sono solo per Linux.
+Su Windows, per ora, ci sono **Soul Spark**, **Tidy My Cloud** e **Transcriber** (che usa
+VoiceStudio per Windows); le altre app sono solo per Linux.
 
 ### Linux
 
