@@ -24,9 +24,9 @@ la versione che hai e l'ultima uscita, e i pulsanti **Installa**, **Aggiorna** e
 
 Le app non sono pubbliche: le vede solo chi è stato invitato. Il launcher ti guida passo passo.
 
-1. **Collega GitHub**: serve un account GitHub (gratis; se non ce l'hai, il launcher ha il link per crearlo).
-   Premi *Collega GitHub*, si apre il browser: incolla il codice che vedi nel launcher e autorizza.
-2. **Chiedi l'accesso**: il launcher mostra il tuo nome GitHub con il pulsante *Copia*; mandalo a Eraser.
+1. **Accedi con GitHub**: se hai già un account GitHub usa quello; se no, *Crea un account* (è gratis).
+   Si apre il browser: incolla il codice che vedi nel launcher e autorizza.
+2. **Chiedi l'accesso**: un clic su *Chiedi l'accesso* ed Eraser riceve la richiesta nel suo launcher.
 3. **Accetta l'invito**: appena Eraser ti invita, nel launcher compare *Accetta invito*. Un clic e vedi le app.
 4. **Installa** quelle che vuoi. Se un'app ha bisogno di pacchetti del sistema, il launcher ti chiede la
    password del computer.
@@ -38,6 +38,8 @@ il launcher.
 
 - **Su che sistemi funziona?** Linux a 64 bit recente: Ubuntu 22.04 o successivo, Linux Mint 21+, Debian 12+,
   Fedora, Bazzite, Arch/CachyOS. Alcune app funzionano solo su certi sistemi: il launcher lo indica.
+- **La richiesta di accesso è pubblica?** Compare nella pagina *Issues* di questo repository con il tuo nome
+  GitHub (che è già pubblico) e si chiude quando Eraser risponde. Nient'altro.
 - **I miei dati?** Il launcher non salva password. L'accesso a GitHub resta sul tuo computer (lo gestisce il
   programma ufficiale di GitHub, *gh*, incluso nel launcher). Quando togli un'app, i tuoi file restano.
 - **Come lo tolgo?** Cancella `~/.local/share/eraser-launcher` e la voce *Eraser Launcher* dal menu
