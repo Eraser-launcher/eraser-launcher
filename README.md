@@ -61,5 +61,11 @@ il launcher.
   Linux: cancella `~/.local/share/eraser-launcher` e la voce *Eraser Launcher* dal menu
   (`~/.local/share/applications/eraser-launcher.desktop`).
 
+## Sostienimi
+
+Se le app ti sono utili, puoi offrirmi un caffè ☕
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y8N429WLRR)
+
 <sub>Windows SmartScreen può avvisare perché l'installatore non è firmato con un certificato a pagamento: è normale
 per i programmi piccoli. Dentro il launcher: Python, Qt/PyQt6 (GPL) e GitHub CLI (MIT). Caratteri Orbitron e Rajdhani (SIL OFL).</sub>
