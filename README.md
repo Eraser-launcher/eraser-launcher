@@ -7,7 +7,7 @@ la versione che hai e l'ultima uscita, e i pulsanti **Installa**, **Aggiorna** e
   <a href="https://github.com/eraser-launcher/eraser-launcher/releases/latest/download/Eraser-Launcher-x86_64.AppImage">
     <img src="immagini/scarica-linux.png" alt="Scarica Eraser Launcher per Linux" width="420">
   </a>
-  <a href="https://github.com/eraser-launcher/eraser-launcher/releases/download/v1.23.2/Eraser-Launcher-Setup.exe">
+  <a href="https://github.com/eraser-launcher/eraser-launcher/releases/latest/download/Eraser-Launcher-Setup.exe">
     <img src="immagini/scarica-windows.png" alt="Scarica Eraser Launcher per Windows" width="420">
   </a>
 </p>
@@ -22,7 +22,7 @@ la versione che hai e l'ultima uscita, e i pulsanti **Installa**, **Aggiorna** e
 3. **Avanti → Installa**: non servono permessi da amministratore. Il launcher si apre da solo e lo ritrovi
    nel menu Start come *Eraser Launcher*.
 
-La versione per Windows è ferma alla 1.23.2. Su Windows, per ora, ci sono **Soul Spark**, **Tidy My Cloud** e **Transcriber** (che usa
+Su Windows, per ora, ci sono **Soul Spark**, **Tidy My Cloud** e **Transcriber** (che usa
 VoiceStudio per Windows); le altre app sono solo per Linux.
 
 ### Linux
